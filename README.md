@@ -5,5 +5,14 @@
 ## About Me
 
 I am a CCNA-certified Fourth-year Information Technology student at the University of Cebu – Main Campus, based in Cebu City, Philippines.
-
 I enjoy designing, implementing, and troubleshooting networks through hands-on laboratories and real-world-inspired business simulations.
+
+This portfolio documents my hands-on networking projects, network designs, device configurations, troubleshooting procedures, and technical learning progress.
+
+## Certifications
+
+- **Cisco Certified Network Associate (CCNA)** — Cisco  
+  December 2026 – December 2029 | [Verify Credential](https://www.credly.com/badges/48171382-a59d-4187-89df-fbd01d814450/public_url)
+
+- **Test of Practical Competency in IT (TOPCIT) – Level 3**  
+  August 2026 – August 2029
