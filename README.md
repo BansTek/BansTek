@@ -21,7 +21,6 @@ This portfolio documents my hands-on networking projects, network designs, devic
   <img src="./assets/ccna_badge.png" width="110" alt="Cisco Certified Network Associate">
 </a>
 
-
 ## Technical Skills
 
 | Category | Technologies & Skills |
@@ -37,20 +36,14 @@ This portfolio documents my hands-on networking projects, network designs, devic
 
 ## Featured Projects
 
-### [Small Business Network – VLAN Configuration](https://github.com/BansTek/Networking-Labs/tree/main/01-VLAN-Configuration)
+### [Networking Labs](https://github.com/BansTek/Networking-Labs)
 
-Designed and implemented a Layer 2 network for a small business,
-separating Sales, IT, and HR departments using VLANs while maintaining
-same-department connectivity across multiple switches.
+A growing collection of hands-on networking laboratories using
+Cisco Packet Tracer, focused on applying CCNA concepts through
+network configuration, implementation, verification, and troubleshooting.
 
-**Technologies:** Cisco Packet Tracer, VLANs, 802.1Q Trunking, IPv4
+Each laboratory includes network topologies, device configurations,
+verification procedures, and technical documentation.
 
-### [Network Link Redundancy – EtherChannel](https://github.com/BansTek/Networking-Labs/tree/main/02-EtherChannel)
-
-Improved inter-switch connectivity by implementing LACP EtherChannel,
-combining two physical links into a single logical connection to
-increase aggregate bandwidth and provide link redundancy.
-
-**Technologies:** Cisco Packet Tracer, EtherChannel, LACP, VLANs, Trunking
-
-[View All Networking Labs](https://github.com/BansTek/Networking-Labs)
+**Technologies:** Cisco IOS, Cisco Packet Tracer, Routing and Switching,
+Network Services, and Network Security.
