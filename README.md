@@ -18,5 +18,5 @@ This portfolio documents my hands-on networking projects, network designs, devic
   August 2026 – August 2029
 
 <a href="https://www.credly.com/badges/48171382-a59d-4187-89df-fbd01d814450/public_url">
-  <img src="./assets/ccna (1).png" width="110" alt="Cisco Certified Network Associate">
+  <img src="./assets/ccna_badge.png" width="110" alt="Cisco Certified Network Associate">
 </a>
