@@ -38,12 +38,9 @@ This portfolio documents my hands-on networking projects, network designs, devic
 
 ### [Networking Labs](https://github.com/BansTek/Networking-Labs)
 
-A growing collection of hands-on networking laboratories using
-Cisco Packet Tracer, focused on applying CCNA concepts through
-network configuration, implementation, verification, and troubleshooting.
+A collection of hands-on Cisco Packet Tracer laboratories
+demonstrating networking fundamentals through practical
+configuration, implementation, verification, and troubleshooting.
 
-Each laboratory includes network topologies, device configurations,
-verification procedures, and technical documentation.
-
-**Technologies:** Cisco IOS, Cisco Packet Tracer, Routing and Switching,
-Network Services, and Network Security.
+The repository includes network topologies, Cisco IOS configurations,
+connectivity tests, and technical documentation.
