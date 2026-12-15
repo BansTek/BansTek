@@ -1,4 +1,4 @@
-# Hi, I'm Vans Gonzales
+<img width="1914" height="1040" alt="image" src="https://github.com/user-attachments/assets/7138f9fa-d178-478e-aa32-cdbbc2b89721" /># Hi, I'm Vans Gonzales
 
 **CCNA | Aspiring Network Engineer | Cloud Networking Enthusiast**
 
@@ -20,3 +20,17 @@ This portfolio documents my hands-on networking projects, network designs, devic
 <a href="https://www.credly.com/badges/48171382-a59d-4187-89df-fbd01d814450/public_url">
   <img src="./assets/ccna_badge.png" width="110" alt="Cisco Certified Network Associate">
 </a>
+
+
+## Technical Skills
+
+| Category | Technologies & Skills |
+|----------|----------------------|
+| Networking Fundamentals | TCP/IP, OSI Model, IPv4, IPv6, Subnetting, VLSM |
+| Routing | Static Routing, Default Routing, OSPF, Inter-VLAN Routing |
+| Switching | VLANs, 802.1Q Trunking, STP, EtherChannel, LACP |
+| Network Services | DHCP, DHCP Relay, NAT, PAT |
+| Network Security | ACLs, SSH |
+| Networking Tools | Cisco Packet Tracer, Cisco IOS CLI |
+| Technical Support | LAN Setup, Hardware and Software Troubleshooting |
+| Programming & Development | JavaScript, PHP, React, MySQL, HTML, CSS |
