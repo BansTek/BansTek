@@ -1,4 +1,4 @@
-<img width="1914" height="1040" alt="image" src="https://github.com/user-attachments/assets/7138f9fa-d178-478e-aa32-cdbbc2b89721" /># Hi, I'm Vans Gonzales
+# Hi, I'm Vans Gonzales
 
 **CCNA | Aspiring Network Engineer | Cloud Networking Enthusiast**
 
