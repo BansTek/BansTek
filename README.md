@@ -34,3 +34,23 @@ This portfolio documents my hands-on networking projects, network designs, devic
 | Networking Tools | Cisco Packet Tracer, Cisco IOS CLI |
 | Technical Support | LAN Setup, Hardware and Software Troubleshooting |
 | Programming & Development | JavaScript, PHP, React, MySQL, HTML, CSS |
+
+## Featured Projects
+
+### [Small Business Network – VLAN Configuration](https://github.com/BansTek/Networking-Labs/tree/main/01-VLAN-Configuration)
+
+Designed and implemented a Layer 2 network for a small business,
+separating Sales, IT, and HR departments using VLANs while maintaining
+same-department connectivity across multiple switches.
+
+**Technologies:** Cisco Packet Tracer, VLANs, 802.1Q Trunking, IPv4
+
+### [Network Link Redundancy – EtherChannel](https://github.com/BansTek/Networking-Labs/tree/main/02-EtherChannel)
+
+Improved inter-switch connectivity by implementing LACP EtherChannel,
+combining two physical links into a single logical connection to
+increase aggregate bandwidth and provide link redundancy.
+
+**Technologies:** Cisco Packet Tracer, EtherChannel, LACP, VLANs, Trunking
+
+[View All Networking Labs](https://github.com/BansTek/Networking-Labs)
