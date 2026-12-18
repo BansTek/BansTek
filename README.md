@@ -15,7 +15,7 @@ This portfolio documents my hands-on networking projects, network designs, devic
   December 2026 – December 2029 | [Verify Credential](https://www.credly.com/badges/48171382-a59d-4187-89df-fbd01d814450/public_url)
 
 - **Test of Practical Competency in IT (TOPCIT) – Level 3**  
-  August 2026 – August 2029 | [Verify Credential]([https://www.credly.com/badges/48171382-a59d-4187-89df-fbd01d814450/public_url](https://drive.google.com/file/d/1D3caY4J4igq09ssK1nr9tXzuxm6dQVLn/view?usp=sharing))
+  August 2026 – August 2029 | [Verify Credential](https://www.credly.com/badges/48171382-a59d-4187-89df-fbd01d814450/public_url](https://drive.google.com/file/d/1D3caY4J4igq09ssK1nr9tXzuxm6dQVLn/view?usp=sharing) 
 
 <a href="https://www.credly.com/badges/48171382-a59d-4187-89df-fbd01d814450/public_url">
   <img src="./assets/ccna_badge.png" width="110" alt="Cisco Certified Network Associate">
